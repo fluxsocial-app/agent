@@ -21,8 +21,9 @@ best posting times.
    `https://www.fluxsocial.app/api/mcp` to their client. It signs in with OAuth in the
    browser, so no key is ever pasted into chat.
    - Claude Code: `claude mcp add --transport http fluxsocial https://www.fluxsocial.app/api/mcp`
-   - Codex: `codex mcp add fluxsocial --url https://www.fluxsocial.app/api/mcp`
-   - Gemini CLI: `gemini mcp add --transport http fluxsocial https://www.fluxsocial.app/api/mcp`
+   - Codex: `codex mcp add fluxsocial --url https://www.fluxsocial.app/api/mcp`, then
+     `codex mcp login fluxsocial`
+   - Gemini CLI: `gemini extensions install https://github.com/fluxsocial-app/agent`
    - claude.ai / ChatGPT: Settings → Connectors → add a custom connector with that URL.
 2. **REST API (when MCP isn't possible).** Use `https://www.fluxsocial.app/api/v1` with
    `Authorization: Bearer $FLUX_API_KEY`. Read the key from the environment. Never ask the

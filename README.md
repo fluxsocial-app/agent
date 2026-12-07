@@ -51,6 +51,7 @@ gemini extensions install https://github.com/fluxsocial-app/agent
 
 ```bash
 codex mcp add fluxsocial --url https://www.fluxsocial.app/api/mcp
+codex mcp login fluxsocial
 ```
 
 **Cursor**:
