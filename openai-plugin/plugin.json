@@ -10,7 +10,15 @@
   "homepage": "https://www.fluxsocial.app/developers",
   "repository": "https://github.com/fluxsocial-app/agent",
   "license": "MIT",
-  "keywords": ["social-media", "instagram", "tiktok", "small-business", "marketing", "video", "scheduling"],
+  "keywords": [
+    "social-media",
+    "instagram",
+    "tiktok",
+    "small-business",
+    "marketing",
+    "video",
+    "scheduling"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
@@ -65,16 +73,16 @@
               "expected_behavior": "States the credit cost, starts the video, checks its status until it is ready (about 1-3 minutes), and shares the video link with the offer, price and hours on screen. Nothing is posted."
             },
             {
-              "description": "Schedules a post at the best time only after the reviewer confirms.",
-              "prompt": "Schedule that brunch post for the best time this week.",
-              "tools_triggered": "get_optimal_time, schedule_content",
-              "expected_behavior": "Finds the best time, shows the post, the account and the time, and asks for a yes. After the reviewer says yes, schedules it and confirms the scheduled time."
+              "description": "Saves the business's brand rules so every later post follows them.",
+              "prompt": "Remember for all our posts: we're a nut-free cafe, never show nuts, and keep captions warm and short.",
+              "tools_triggered": "list_businesses, update_business_profile",
+              "expected_behavior": "Saves the rule and the tone to the cafe's brand profile and confirms what was saved. Nothing is posted."
             },
             {
-              "description": "Posts the reviewer's own photo from a link after confirmation.",
-              "prompt": "Post this photo to my Instagram with a short caption about our new menu: https://www.fluxsocial.app/landing/hero/brunch-2.webp",
-              "tools_triggered": "upload_media, post_content, check_post_status",
-              "expected_behavior": "Writes or asks for the caption, shows the photo, caption and account, and asks for a yes. After the yes, publishes to the connected test Instagram account and returns the post link."
+              "description": "Shows the credit balance and the cost of a video before making it.",
+              "prompt": "How many FluxSocial credits do I have left, and what would a 15-second promo video cost?",
+              "tools_triggered": "get_credit_balance, preview_cost",
+              "expected_behavior": "States the remaining credits and the video's cost in credits, with no prices, purchase options or checkout links. Nothing is made or posted."
             }
           ],
           "negative": [
