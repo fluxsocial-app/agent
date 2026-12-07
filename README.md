@@ -75,6 +75,7 @@ variable. See [the API reference](skills/fluxsocial/references/rest-api.md).
 | `.mcp.json`, `mcp.json` | The MCP server for Claude Code plugins and other clients |
 | `.cursor-plugin/` | Cursor plugin |
 | `gemini-extension.json` | Gemini CLI extension |
+| `claude-directory/` | The plugin listed in Claude's directory: captions and publishing with your own media, on `https://www.fluxsocial.app/api/mcp/publish` |
 
 ## Links
 

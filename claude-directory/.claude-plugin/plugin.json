@@ -1,0 +1,25 @@
+{
+  "name": "fluxsocial",
+  "displayName": "FluxSocial",
+  "version": "1.0.0",
+  "description": "Write Instagram and TikTok posts for a small business in its brand voice, then publish or schedule them with the owner's own photos and videos at the best time. Connects to the hosted FluxSocial MCP server with OAuth sign-in.",
+  "author": {
+    "name": "FluxSocial",
+    "url": "https://www.fluxsocial.app"
+  },
+  "homepage": "https://www.fluxsocial.app/developers",
+  "privacyPolicyUrl": "https://www.fluxsocial.app/legal/privacy",
+  "repository": "https://github.com/fluxsocial-app/agent",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "instagram",
+    "tiktok",
+    "small-business",
+    "marketing",
+    "scheduling"
+  ],
+  "skills": [
+    "./skills/fluxsocial-posts"
+  ]
+}
