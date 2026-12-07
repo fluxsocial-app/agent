@@ -8,7 +8,13 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "client": { "mode": "dcr" }
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://www.fluxsocial.app/api/oauth/authorize",
+            "tokenUrl": "https://www.fluxsocial.app/api/oauth/token",
+            "registrationUrl": "https://www.fluxsocial.app/api/oauth/register",
+            "resource": "https://www.fluxsocial.app/api/mcp"
           }
         }
       }
