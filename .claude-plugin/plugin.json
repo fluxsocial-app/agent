@@ -8,7 +8,7 @@
   },
   "homepage": "https://www.fluxsocial.app/developers",
   "privacyPolicyUrl": "https://www.fluxsocial.app/legal/privacy",
-  "repository": "https://github.com/OWNER/fluxsocial-agent",
+  "repository": "https://github.com/fluxsocial-app/agent",
   "license": "MIT",
   "keywords": [
     "social-media",

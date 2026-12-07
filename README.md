@@ -27,7 +27,7 @@ It always asks before posting anything public.
 **Claude Code**
 
 ```bash
-claude plugin marketplace add REPO
+claude plugin marketplace add fluxsocial-app/agent
 claude plugin install fluxsocial@fluxsocial
 ```
 
@@ -38,13 +38,13 @@ or only the MCP server:
 more)
 
 ```bash
-npx skills add REPO
+npx skills add fluxsocial-app/agent
 ```
 
 **Gemini CLI**
 
 ```bash
-gemini extensions install https://github.com/REPO
+gemini extensions install https://github.com/fluxsocial-app/agent
 ```
 
 **Codex**
