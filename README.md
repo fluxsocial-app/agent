@@ -76,6 +76,7 @@ variable. See [the API reference](skills/fluxsocial/references/rest-api.md).
 | `.cursor-plugin/` | Cursor plugin |
 | `gemini-extension.json` | Gemini CLI extension |
 | `claude-directory/` | The plugin listed in Claude's directory: captions and publishing with your own media, on `https://www.fluxsocial.app/api/mcp/publish` |
+| `openai-plugin/` | The ChatGPT and Codex plugin directory package; `python openai-plugin/build.py` makes the ZIP |
 
 ## Links
 

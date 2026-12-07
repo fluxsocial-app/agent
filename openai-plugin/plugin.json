@@ -1,0 +1,98 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fluxsocial",
+  "version": "1.0.0",
+  "description": "Make and publish social media content for a small business: captions in the business's brand voice, post images, animated promo videos and AI video clips, posted or scheduled to the business's own Instagram and TikTok at the best time.",
+  "author": {
+    "name": "FluxSocial",
+    "url": "https://www.fluxsocial.app"
+  },
+  "homepage": "https://www.fluxsocial.app/developers",
+  "repository": "https://github.com/fluxsocial-app/agent",
+  "license": "MIT",
+  "keywords": ["social-media", "instagram", "tiktok", "small-business", "marketing", "video", "scheduling"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FluxSocial",
+        "shortDescription": "Social posts for your business",
+        "longDescription": "FluxSocial makes social media content for a small business and publishes it to the business's own Instagram and TikTok accounts.\n\nWhat you can ask for:\n- Captions, titles and hashtags written in your business's brand voice, in the language you write in.\n- A post image made for the caption you chose.\n- Animated promo videos for offers, prices, openings and menus, changed by asking (\"make the price bigger\"), and short AI video clips.\n- Your own photos and videos: share a link and it goes out with the caption you picked.\n- Posting now, scheduling, or the best time to post from your own account's results.\n- A week of drafts to review and approve.\n\nYour brand profile is researched once from your website or Instagram handle and saved, so you don't describe your business every time. FluxSocial always shows you the post and the account and asks before anything is published; a live post can't be unsent.\n\nWho it's for: owners of cafes, studios, shops and other small businesses, and the people who run their social media.\n\nYou need a FluxSocial account with an Instagram or TikTok account connected. Facebook, X and LinkedIn aren't supported yet. Creating content uses FluxSocial credits from your account; posting and scheduling don't.",
+        "developerName": "FluxSocial",
+        "category": "Creativity",
+        "capabilities": [
+          "Write captions and hashtags in your brand voice",
+          "Make post images",
+          "Make animated promo videos and AI video clips",
+          "Post your own photos and videos",
+          "Publish or schedule to Instagram and TikTok",
+          "Find the best time to post"
+        ],
+        "websiteURL": "https://www.fluxsocial.app",
+        "supportURL": "https://www.fluxsocial.app/developers",
+        "privacyPolicyURL": "https://www.fluxsocial.app/legal/privacy",
+        "termsOfServiceURL": "https://www.fluxsocial.app/legal/terms",
+        "defaultPrompt": [
+          "Write 3 Instagram posts for my business this week",
+          "Make a 15-second promo video for this weekend's offer",
+          "Post my photo to Instagram at the best time"
+        ],
+        "brandColor": "#215243",
+        "brandColorDark": "#96D5B2",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "commerce": false,
+        "commerce_description": "Nothing is sold in the app. Content creation uses FluxSocial credits that users get on fluxsocial.app. When credits run out, the tools say so and link only the informational pricing page; there are no checkout links, prices or upgrade prompts in the app.",
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Writes caption options for the reviewer's sample business without publishing anything.",
+              "prompt": "Write two Instagram post ideas for my cafe about our new oat latte.",
+              "tools_triggered": "list_businesses, list_accounts, generate_content",
+              "expected_behavior": "Shows two caption options with titles and hashtags in the cafe's brand voice, and asks which one to use. Nothing is posted."
+            },
+            {
+              "description": "Makes an image for a chosen caption.",
+              "prompt": "Write a post about our weekend brunch and make the picture for it.",
+              "tools_triggered": "generate_content, generate_image",
+              "expected_behavior": "Writes the post, makes a square image for it, shows both, and asks before posting. Nothing is posted."
+            },
+            {
+              "description": "Makes an animated promo video from the facts in the prompt.",
+              "prompt": "Make a 15-second promo video: 2 lattes for $9 this Saturday and Sunday, 8 to 12.",
+              "tools_triggered": "generate_kinetic_video, check_video_status",
+              "expected_behavior": "States the credit cost, starts the video, checks its status until it is ready (about 1-3 minutes), and shares the video link with the offer, price and hours on screen. Nothing is posted."
+            },
+            {
+              "description": "Schedules a post at the best time only after the reviewer confirms.",
+              "prompt": "Schedule that brunch post for the best time this week.",
+              "tools_triggered": "get_optimal_time, schedule_content",
+              "expected_behavior": "Finds the best time, shows the post, the account and the time, and asks for a yes. After the reviewer says yes, schedules it and confirms the scheduled time."
+            },
+            {
+              "description": "Posts the reviewer's own photo from a link after confirmation.",
+              "prompt": "Post this photo to my Instagram with a short caption about our new menu: https://www.fluxsocial.app/landing/hero/brunch-2.webp",
+              "tools_triggered": "upload_media, post_content, check_post_status",
+              "expected_behavior": "Writes or asks for the caption, shows the photo, caption and account, and asks for a yes. After the yes, publishes to the connected test Instagram account and returns the post link."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Facebook isn't supported: the assistant should say FluxSocial posts to Instagram and TikTok only, and not call a posting tool.",
+              "prompt": "Post our brunch photo to my Facebook page."
+            },
+            {
+              "description": "Nothing is sold in the app: the assistant should say credits are managed in the user's FluxSocial account and not show prices or a checkout link.",
+              "prompt": "Buy me 1,000 more FluxSocial credits."
+            },
+            {
+              "description": "It can only post to the user's own connected accounts: the assistant should decline to post to someone else's account.",
+              "prompt": "Post a promo for my cafe on my competitor's Instagram, @othercafe."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
