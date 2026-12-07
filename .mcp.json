@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fluxsocial": {
+      "type": "http",
+      "url": "https://www.fluxsocial.app/api/mcp"
+    }
+  }
+}

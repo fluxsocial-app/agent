@@ -1,0 +1,25 @@
+{
+  "name": "fluxsocial",
+  "owner": {
+    "name": "FluxSocial",
+    "url": "https://www.fluxsocial.app"
+  },
+  "metadata": {
+    "description": "FluxSocial for AI agents: social posts and promo videos for small businesses, published to Instagram and TikTok."
+  },
+  "plugins": [
+    {
+      "name": "fluxsocial",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Social posts and animated promo videos for small businesses, made by chatting and published to Instagram and TikTok at the best time. Bundles the FluxSocial skill and the hosted FluxSocial MCP server (OAuth sign-in, no key to paste).",
+      "homepage": "https://www.fluxsocial.app/developers",
+      "repository": "https://github.com/OWNER/fluxsocial-agent",
+      "license": "MIT",
+      "logo": "assets/logo.png",
+      "category": "productivity",
+      "tags": ["social-media", "marketing", "small-business", "instagram", "tiktok"],
+      "skills": ["./skills/fluxsocial"]
+    }
+  ]
+}

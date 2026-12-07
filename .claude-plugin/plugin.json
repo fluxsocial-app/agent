@@ -1,0 +1,26 @@
+{
+  "name": "fluxsocial",
+  "version": "1.0.0",
+  "description": "Social posts and animated promo videos for small businesses, made by chatting and published to Instagram and TikTok at the best time. Bundles the FluxSocial skill and the hosted FluxSocial MCP server (OAuth sign-in, no key to paste).",
+  "author": {
+    "name": "FluxSocial",
+    "url": "https://www.fluxsocial.app"
+  },
+  "homepage": "https://www.fluxsocial.app/developers",
+  "privacyPolicyUrl": "https://www.fluxsocial.app/legal/privacy",
+  "repository": "https://github.com/OWNER/fluxsocial-agent",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "instagram",
+    "tiktok",
+    "small-business",
+    "marketing",
+    "video",
+    "scheduling",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/fluxsocial"
+  ]
+}

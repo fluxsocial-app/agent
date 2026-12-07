@@ -1,0 +1,12 @@
+{
+  "name": "fluxsocial",
+  "version": "1.0.0",
+  "description": "Social posts and animated promo videos for small businesses, made by chatting and published to Instagram and TikTok at the best time. Bundles the FluxSocial skill and the hosted FluxSocial MCP server (OAuth sign-in, no key to paste).",
+  "contextFileName": "skills/fluxsocial/SKILL.md",
+  "mcpServers": {
+    "fluxsocial": {
+      "httpUrl": "https://www.fluxsocial.app/api/mcp",
+      "description": "The hosted FluxSocial MCP server (streamable HTTP). Gemini CLI opens a browser to sign in to FluxSocial on first use; no key or local install."
+    }
+  }
+}
