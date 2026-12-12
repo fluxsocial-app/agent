@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fluxsocial",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make and publish social media content for a small business: captions in the business's brand voice, post images, animated promo videos and AI video clips, posted or scheduled to the business's own Instagram and TikTok at the best time.",
   "author": {
     "name": "Eliran Elnasi",
