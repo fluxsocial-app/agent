@@ -31,7 +31,7 @@ curl -s https://www.fluxsocial.app/api/v1/businesses \
 
 | Method | Path | What it does |
 | --- | --- | --- |
-| POST | `/video/kinetic` | Animated text video. `{ businessId, prompt or sourceUrl, durationSeconds? (5-30), aspectRatio?, videoType? }` → `operationId`. 400-600 credits |
+| POST | `/video/kinetic` | Reel from real clips/photos or animated text video. `{ businessId, prompt or sourceUrl, videos? (up to 6 URLs), durationSeconds? (5-30), aspectRatio?, videoType? }` → `operationId`. 400-600 credits |
 | POST | `/video/kinetic/{operationId}/edit` | `{ instruction }` → a new `operationId`. 100 credits |
 | POST | `/video` | AI footage clip → `operationId`. 1,200 credits |
 | GET | `/video/{operationId}` | Progress; `status` is `completed` with a `videoUrl` when ready. Poll every 10-15 s |

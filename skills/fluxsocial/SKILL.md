@@ -1,6 +1,6 @@
 ---
 name: fluxsocial
-description: Make and publish social media content for a small business with FluxSocial. Writes Instagram and TikTok captions and hashtags in the business's brand voice, makes the post image, makes animated promo videos (offers, prices, openings) and AI video clips, and posts or schedules them at the best time. Use when the user wants posts, a promo video, a week of content, or to publish or schedule to Instagram or TikTok for their business.
+description: Make and publish social media content for a small business with FluxSocial. Writes Instagram and TikTok captions and hashtags in the business's brand voice, makes the post image, cuts vertical 9:16 Reels from real clips and photos, makes animated promo videos (offers, prices, openings) and AI video clips, and posts or schedules them at the best time. Use when the user wants posts, a Reel or promo video, a week of content, or to publish or schedule to Instagram or TikTok for their business.
 license: MIT
 compatibility: Needs network access to https://www.fluxsocial.app and a FluxSocial account (free credits to start).
 metadata:
@@ -61,11 +61,14 @@ best posting times.
 4. Confirm, then `post_content` now or `schedule_content`. For "at the best time", call
    `get_optimal_time` (it can run alongside step 3) and pass its `scheduledDateTime`.
 
-### An animated promo video (offers, prices, openings, menus)
+### A Reel or promo video (real clips, offers, prices, openings, menus)
 
 1. `generate_kinetic_video` with `businessId` and a `prompt` that has every fact to show
    ("2 lattes for $9 this weekend, Sat-Sun 8-12"). Or pass `sourceUrl` (a product or website
-   page) and it reads the facts and pictures from it. 5-30 seconds, 9:16 by default.
+   page) and it reads the facts and pictures from it. For a vertical 9:16 Reel of a place, event,
+   food or product, pass up to 6 public clip links in `videos` — or let it pick clips and photos
+   from `sourceUrl` and the connected account automatically. With too little real footage it
+   renders an animated promo video instead. 5-30 seconds, 9:16 by default.
 2. Poll `check_video_status`. Share the video.
 3. Changes: `edit_kinetic_video` with one plain instruction ("make the price bigger"). It
    returns a new `operationId` to poll. 100 credits.
